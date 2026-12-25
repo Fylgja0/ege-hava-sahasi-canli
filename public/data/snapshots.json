@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T06:48:19.037Z",
+  "updatedAt": "2026-12-25T14:27:36.353Z",
   "isDemo": false,
   "bbox": {
     "lamin": 36.5,
@@ -8,7 +8,7 @@
     "lomax": 30.5,
     "areaSqDeg": 24
   },
-  "totalSnapshots": 203,
+  "totalSnapshots": 204,
   "snapshots": [
     {
       "timestamp": "2026-10-25T18:54:29.713Z",
@@ -2239,6 +2239,17 @@
       "airborneCount": 42,
       "avgAltitudeM": 8568,
       "avgVelocityKmh": 734,
+      "source": "opensky-live",
+      "isDemo": false,
+      "status": "ok"
+    },
+    {
+      "timestamp": "2026-12-25T14:27:36.353Z",
+      "unixTime": 1798208853,
+      "aircraftCount": 36,
+      "airborneCount": 36,
+      "avgAltitudeM": 9993,
+      "avgVelocityKmh": 810,
       "source": "opensky-live",
       "isDemo": false,
       "status": "ok"
